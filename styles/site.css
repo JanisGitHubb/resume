@@ -68,6 +68,17 @@ body.focus-open #page { opacity: 0; pointer-events: none; }
 .sec .edu-block { flex: 1; opacity: 1; }
 .sec .contact-content { opacity: 1; margin: 0; max-width: 640px; }
 .sec--last { padding-bottom: 120px; }
+.insta-card {
+    display: flex; gap: 48px; align-items: center; margin-top: 20px; padding: 36px 40px;
+    border: 1px solid var(--border); border-radius: 10px; background: rgba(240, 236, 230, 0.55);
+}
+.insta-text { flex: 1 1 0; }
+.insta-kicker { display: block; font-size: 0.78rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 10px; }
+.insta-text h3 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); font-weight: 700; letter-spacing: -0.035em; line-height: 1; }
+.insta-text p { margin-top: 14px; max-width: 360px; color: var(--text-secondary); line-height: 1.5; }
+.insta-btn { display: inline-block; margin-top: 24px; padding: 11px 22px; border-radius: 4px; background: var(--text); color: var(--bg); font-size: 0.9rem; font-weight: 600; transition: opacity 0.2s; }
+.insta-btn:hover { opacity: 0.8; }
+.insta-card .pov-insta { flex: 0 1 460px; }
 .contact-row { display: flex; align-items: center; gap: 48px; }
 .contact-row .contact-content { flex: 1 1 auto; }
 .contact-photo { flex: 0 0 auto; width: clamp(180px, 22vw, 300px); aspect-ratio: 1; border-radius: 50%; object-fit: cover; filter: grayscale(1); }
@@ -113,6 +124,7 @@ body.focus-open #focus-back { display: block; }
     .tiles, .tiles--text { grid-template-columns: 1fr; }
     .tile-stage { height: 36vh; min-height: 230px; }
     .sec .edu-content { flex-direction: column; }
+    .insta-card { flex-direction: column; align-items: stretch; gap: 24px; padding: 24px 18px; }
     .contact-row { flex-direction: column-reverse; align-items: flex-start; gap: 24px; }
     .contact-photo { width: 140px; }
     #focus-back { left: 16px; top: 64px; }
