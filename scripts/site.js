@@ -293,7 +293,7 @@
         document.getElementById('focus-layer').scrollTop = 0;
         Object.keys(models).forEach(function (k) { models[k].spin.rotation.x = 0; });
         if (id === 'hand' && handRig) { models.hand && (models.hand.spin.rotation.y = 0); handRig.burst(); handRig.setAuto('detail', 1.6); setRange('hand-explode-range', 0); setRange('hand-grip-range', 0); handRig.setExplode(0); }
-        if (id === 'povcase') { if (phone) phone.want = 56; setRange('explode-range', 70); loadInstagram(); inlineModel('v1-mount-canvas', 'iphone-mount.stl', 280, 0); }
+        if (id === 'povcase') { if (phone) phone.want = 56; setRange('explode-range', 70); inlineModel('v1-mount-canvas', 'iphone-mount.stl', 280, 0); }
         if (id === 'eclipse') inlineModel('clamp-canvas', 'Antennaclamp.stl', 200, Math.PI / 2);
     }
     function closeFocus() {
@@ -347,6 +347,13 @@
             closeFocus();
         });
         lightboxes(); contactForm();
+
+        // fetch Instagram's preview only when its card (end of Projects) gets close
+        var impact = document.getElementById('insta');
+        if (impact && window.IntersectionObserver) {
+            var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { loadInstagram(); io.disconnect(); } }, { rootMargin: '600px 0px' });
+            io.observe(impact);
+        } else loadInstagram();
     }
     function on(id, fn) { var el = document.getElementById(id); if (el) el.addEventListener('input', function () { fn(this.value / 100); }); }
 
