@@ -63,6 +63,16 @@ body.focus-open #page { opacity: 0; pointer-events: none; }
 .tile--logo .tile-stage img { max-width: 72%; max-height: 34%; }
 .tile--logo .tile-stage img.tall { max-height: 62%; }
 .tile--logo .tile-meta { margin-top: 0; }
+.tiles--exp { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.tiles--exp .tile--logo .tile-stage { height: 22vh; min-height: 170px; }
+.tiles--exp .tile--logo .tile-stage img { max-width: 80%; max-height: 30%; }
+.tiles--exp .tile--logo .tile-stage img.tall { max-height: 56%; }
+.tiles--exp .tile-meta { flex-direction: column; gap: 2px; }
+@media (max-width: 1100px) { .tiles--exp { grid-template-columns: repeat(2, 1fr); } }
+.logo-pair { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; width: 100%; height: 100%; }
+.tile--logo .tile-stage .logo-pair img { max-width: 64%; max-height: 30%; }
+.focus-logo .logo-pair { flex-direction: row; justify-content: flex-start; gap: 32px; height: auto; }
+.focus-logo .logo-pair img { height: clamp(40px, 6vw, 72px); }
 
 .sec .edu-content { max-width: none; flex-direction: row; gap: 20px; }
 .sec .edu-block { flex: 1; opacity: 1; }
@@ -121,7 +131,7 @@ body.focus-open #focus-back { display: block; }
     .hero-scroll { left: 18px; bottom: 32px; }
     .hero-belt { top: 14%; height: 40%; }
     .sec { padding: 80px 16px 24px; }
-    .tiles, .tiles--text { grid-template-columns: 1fr; }
+    .tiles, .tiles--text, .tiles--exp { grid-template-columns: 1fr; }
     .tile-stage { height: 36vh; min-height: 230px; }
     .sec .edu-content { flex-direction: column; }
     .insta-card { flex-direction: column; align-items: stretch; gap: 24px; padding: 24px 18px; }
