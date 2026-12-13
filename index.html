@@ -12,9 +12,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jānis Stendzenieks</title>
-    <link rel="stylesheet" href="./styles/main.css?v=1796432404">
-    <link rel="stylesheet" href="./styles/site.css?v=1796432404">
-    <link rel="stylesheet" href="./styles/look.css?v=1796432404">
+    <link rel="stylesheet" href="./styles/main.css?v=1797123539">
+    <link rel="stylesheet" href="./styles/site.css?v=1797123539">
+    <link rel="stylesheet" href="./styles/look.css?v=1797123539">
     <style>
         /* RTU logo sits inside the spacer zone at the top of the optical memory detail */
         #project-opticalmemory {
@@ -173,8 +173,8 @@
     <nav class="bar">
         <a href="#" class="bar-home" data-goto="top">Jānis Stendzenieks</a>
         <div class="bar-links">
-            <a href="#" data-goto="projects">Projects</a>
             <a href="#" data-goto="experience">Experience</a>
+            <a href="#" data-goto="projects">Projects</a>
             <a href="#" data-goto="education">Education</a>
             <a href="#" data-goto="contact">Contact</a>
         </div>
@@ -190,9 +190,32 @@
             <span class="hero-scroll">Scroll ↓</span>
         </header>
 
+        <!-- ===== EXPERIENCE ===== -->
+        <section class="sec" id="experience">
+            <div class="sec-head"><h2>Experience</h2></div>
+            <div class="tiles tiles--exp">
+                <a class="tile tile--logo" href="#" data-open="timtec">
+                    <div class="tile-stage"><img src="./assets/images/timtec-logo.png" alt="TIMTEC"></div>
+                    <div class="tile-meta"><span>Vipava, Slovenia</span><b>Apr - Jun 2026</b></div>
+                </a>
+                <a class="tile tile--logo" href="#" data-open="eclipse">
+                    <div class="tile-stage"><img src="./assets/images/eclipse-logo.png" alt="Rice Eclipse" class="tall"></div>
+                    <div class="tile-meta"><span>Houston TX, USA</span><b>Oct 2025 - now</b></div>
+                </a>
+                <a class="tile tile--logo" href="#" data-open="oedk">
+                    <div class="tile-stage"><span class="logo-pair"><img src="./assets/images/tirr-logo.png" alt="TIRR Memorial Hermann"><img src="./assets/images/oedk-logo.png" alt="Rice Oshman Engineering Design Kitchen"></span></div>
+                    <div class="tile-meta"><span>Houston TX, USA</span><b>Aug 2026 - now</b></div>
+                </a>
+                <a class="tile tile--logo" href="#" data-open="tarragon">
+                    <div class="tile-stage"><img src="./assets/images/tarragon-logo.svg" alt="Tarragon Aircraft" class="dark"></div>
+                    <div class="tile-meta"><span>Riga, Latvia</span><b>Jun - Aug 2025</b></div>
+                </a>
+            </div>
+        </section>
+
         <!-- ===== PROJECTS ===== -->
         <section class="sec" id="projects">
-            <div class="sec-head"><span>01</span><h2>Projects</h2></div>
+            <div class="sec-head"><h2>Projects</h2></div>
             <div class="tiles">
                 <a class="tile" href="#" data-open="hand">
                     <div class="tile-stage" data-model="hand" data-size=".92" data-rot="8 0 6" data-spin=".5"></div>
@@ -240,28 +263,9 @@
             </div>
         </section>
 
-        <!-- ===== EXPERIENCE ===== -->
-        <section class="sec" id="experience">
-            <div class="sec-head"><span>02</span><h2>Experience</h2></div>
-            <div class="tiles">
-                <a class="tile tile--logo" href="#" data-open="timtec">
-                    <div class="tile-stage"><img src="./assets/images/timtec-logo.png" alt="TIMTEC"></div>
-                    <div class="tile-meta"><span>Vipava, Slovenia</span><b>Apr - Jun 2026</b></div>
-                </a>
-                <a class="tile tile--logo" href="#" data-open="eclipse">
-                    <div class="tile-stage"><img src="./assets/images/eclipse-logo.png" alt="Rice Eclipse" class="tall"></div>
-                    <div class="tile-meta"><span>Houston TX, USA</span><b>Oct 2025 - now</b></div>
-                </a>
-                <a class="tile tile--logo" href="#" data-open="tarragon">
-                    <div class="tile-stage"><img src="./assets/images/tarragon-logo.svg" alt="Tarragon Aircraft" class="dark"></div>
-                    <div class="tile-meta"><span>Riga, Latvia</span><b>Jun - Aug 2025</b></div>
-                </a>
-            </div>
-        </section>
-
         <!-- ===== EDUCATION ===== -->
         <section class="sec" id="education">
-            <div class="sec-head"><span>03</span><h2>Education</h2></div>
+            <div class="sec-head"><h2>Education</h2></div>
             <div class="edu-content">
                 <div class="edu-block">
                     <h3><a href="https://engineering.rice.edu/" target="_blank">BS - Mechanical Engineering</a></h3>
@@ -282,7 +286,7 @@
 
         <!-- ===== CONTACT ===== -->
         <section class="sec sec--last" id="contact">
-            <div class="sec-head"><span>04</span><h2>Contact</h2></div>
+            <div class="sec-head"><h2>Contact</h2></div>
             <div class="contact-row">
                 <div class="contact-content">
                 <h2>Lets chat!</h2>
@@ -534,6 +538,19 @@
             
             </div>
         </article>
+        <article class="focus focus--plain" id="focus-oedk">
+            <div class="focus-body">
+                <h2 class="focus-logo"><span class="logo-pair"><img src="./assets/images/tirr-logo.png" alt="TIRR Memorial Hermann"><img src="./assets/images/oedk-logo.png" alt="Rice Oshman Engineering Design Kitchen"></span></h2>
+                <span class="detail-date">Houston TX | Aug 2026 - now</span>
+                <div class="detail-role">
+                    <h3>Mechanical Design Engineer</h3>
+                    <p>Handheld device to standardize the ASIA spinal cord injury exam</p>
+                    <p style="color: black; font-style: normal; margin-left: 0; padding-left: 0;">As part of a 5-person team at Rice's Oshman Engineering Design Kitchen, I designed the mechanical system of a handheld device that standardizes the ASIA spinal cord injury exam, in collaboration with TIRR Memorial Hermann. I took part in every phase, from background research and interviews to concept selection and development.</p>
+                    <p style="color: black; font-style: normal; margin-left: 0; padding-left: 0;">I was responsible for the internal force mechanism and the full device housing. The design is modular: the whole device comes apart, which makes it fast to prototype and easy to repair. I iterated through low-, medium- and high-fidelity prototypes, tuning tolerances for 3D-printed fits and correct assembly, designed every part in SolidWorks, and made them through additive manufacturing and machining.</p>
+                </div>
+            
+            </div>
+        </article>
         <article class="focus focus--plain" id="focus-tarragon">
             <div class="focus-body">
                 <h2 class="focus-logo"><a href="https://www.tarragonaircraft.com/" target="_blank"><img src="./assets/images/tarragon-logo.svg" alt="Tarragon Aircraft" class="dark"></a></h2>
@@ -571,8 +588,8 @@
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/STLLoader.js"></script>
-    <script src="./scripts/hand.js?v=1796432404"></script>
-    <script src="./scripts/site.js?v=1796432404"></script>
-    <script src="./scripts/look.js?v=1796432404"></script>
+    <script src="./scripts/hand.js?v=1797123539"></script>
+    <script src="./scripts/site.js?v=1797123539"></script>
+    <script src="./scripts/look.js?v=1797123539"></script>
 </body>
 </html>
