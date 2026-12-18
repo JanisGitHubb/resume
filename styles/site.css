@@ -141,3 +141,9 @@ body.focus-open #focus-back { display: block; }
     .focus { padding: 52px 16px 90px; }
     .focus-stage { height: 46vh; min-height: 260px; }
 }
+
+/* photo pair inside a role card (Rice Eclipse - AFS) */
+.role-photos { display: flex; gap: 14px; margin-top: 16px; }
+.role-photos .detail-role-media { float: none; width: 180px; max-width: none; margin: 0; }
+.role-photos .detail-role-img { aspect-ratio: 2 / 3; object-fit: cover; }
+@media (max-width: 768px) { .role-photos .detail-role-media { width: calc(50% - 7px); } }
